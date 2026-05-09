@@ -5,3 +5,10 @@ h1 {
 h3 {
     text-align: center;
 }
+
+.cause-<uniquifier> {
+  font-family: "Cause", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
